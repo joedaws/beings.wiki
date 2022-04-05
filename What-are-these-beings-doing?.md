@@ -1,0 +1,24 @@
+# Simulating hierarchy, economy and ELDRICH HORROR!
+The ghouls, paranormals, and inter-dimensional beings of this simulation all require ichor to continue being beings. They must expend some 
+ichor every day to remain in existence. The ichor can be obtained by beings either be visiting a spooky location (think of an abandoned library!) where it occurs naturally, or from other beings. When visiting a location, the limited amount of ichor is absorbed into beings according to their rank, i.e., higher rank beings get to consume the maximum allowed ichor for their rank before lower rank beings are allowed to. Beings might have friends that they don't want to stop being, so they may provide some of their excess ichor to a friend. Beings might also take from other beings to obtain ichor. The ability to take ichor from another being depends on their ranks. Higher ranked beings are much more likely to be successful at stealing ichor from lower ranked ones. But it's not impossible for a low ranked being to take from a higher ranked one. 
+
+Beings leave existence when they have no ichor to sustain themselves. Beings come into existence spontaneously at the lowest rank with slight variation on starting ichor.
+
+## Ranks 
+| Rank  | Name | ichor absorption |
+| ----- | -----| ---------------- |
+| 1 (highest) | Old One | 100     |
+| 2           | Minister of the Deep | 50 |
+| 3           | Attendant of the Dead | 25 |
+| 4           | Doom Acolyte | 10 |
+| 5 (lowest)  | Ghast | 5 |
+
+## Social interaction and connections
+
+TODO
+
+## What's the point of all this?
+It's clear from the setup that a successful strategy for a being is to be quite selfish. Taking all the ichor that they can so that they rank up and eventually never have to worry about obtaining ichor. 
+
+> I'd like to know if there is a social structure which leads to a society of beings that don't always behave selfishly and resist adhering to the strict hierarchy inherent in the system.
+
