@@ -13,6 +13,15 @@ Beings leave existence when they have no ichor to sustain themselves. Beings com
 | 4           | Doom Acolyte | 10 | [100, 499] |
 | 5 (lowest)  | Ghast | 5 | [0, 99] |
 
+## Nodes
+The supply of ichor that each node can generate is a random value in the interval `[5*occupancy_limit, 50*occupancy_limit)`
+so that if the node is completely full of beings and they are all bottom rank, there will be enough ichor
+for each to make a full absorption.
+
+### Ichor supply
+
+Each node has 
+
 ## Social interaction and connections
 
 TODO
