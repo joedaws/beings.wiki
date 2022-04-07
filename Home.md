@@ -2,16 +2,16 @@
 The ghouls, paranormals, and inter-dimensional beings of this simulation all require ichor to continue being beings. They must expend some 
 ichor every day to remain in existence. The ichor can be obtained by beings either be visiting a spooky location (think of an abandoned library!) where it occurs naturally, or from other beings. When visiting a location, the limited amount of ichor is absorbed into beings according to their rank, i.e., higher rank beings get to consume the maximum allowed ichor for their rank before lower rank beings are allowed to. Beings might have friends that they don't want to stop being, so they may provide some of their excess ichor to a friend. Beings might also take from other beings to obtain ichor. The ability to take ichor from another being depends on their ranks. Higher ranked beings are much more likely to be successful at stealing ichor from lower ranked ones. But it's not impossible for a low ranked being to take from a higher ranked one. 
 
-Beings leave existence when they have no ichor to sustain themselves. Beings come into existence spontaneously at the lowest rank with slight variation on starting ichor.
+Beings leave existence when they have no ichor to sustain themselves. Beings come into existence spontaneously at the lowest rank with slight variation on starting ichor. Rank is determined by the current amount of ichor that the being possesses. If the current ichor of a being falls with the bounds of the associated ichor interval for a certain rank, then that being is that rank. For example, a being with 803 ichor has rank 2 or "Minister of the Deep".
 
 ## Ranks 
-| Rank  | Name | ichor absorption |
-| ----- | -----| ---------------- |
-| 1 (highest) | Old One | 100     |
-| 2           | Minister of the Deep | 50 |
-| 3           | Attendant of the Dead | 25 |
-| 4           | Doom Acolyte | 10 |
-| 5 (lowest)  | Ghast | 5 |
+| Rank  | Name | ichor absorption | ichor buckets |
+| ----- | -----| ---------------- | ---------------- |
+| 1 (highest) | Old One | 100     | [1000, infinity) |
+| 2           | Minister of the Deep | 50 | [800, 999] |
+| 3           | Attendant of the Dead | 25 | [500, 799] |
+| 4           | Doom Acolyte | 10 | [100, 499] |
+| 5 (lowest)  | Ghast | 5 | [0, 99] |
 
 ## Social interaction and connections
 
