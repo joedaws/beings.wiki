@@ -20,6 +20,8 @@ for each to make a full absorption. Beings can increase
 
 TODO 
 
+Nodes have neighbors to which they are connected. Need to add this to the node struct and module.
+
 Add something to change the occupancy and ichor supply over time if beings work together.
 Similar to how cities grow and the overall supply of goods also increases.
 
